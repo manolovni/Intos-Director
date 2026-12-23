@@ -1,20 +1,22 @@
 # INTOS Director
 
-**Turn your ideas into professional AI video prompts.**
+**Turn your ideas into professional AI video prompts — or build a complete audience-driven video campaign.**
+
+Version 1.1.0
 
 INTOS Director is a free AI directing framework developed by INTOS Academy. It helps you turn a simple idea into a detailed production prompt for an AI video generator.
 
-No coding or filmmaking experience required.
+No coding or filmmaking experience required. Use it for a single video or to develop buyer audiences, research trends, create original characters, and produce a series of targeted videos.
 
 ## Quick Start
 
 ### 1. Open ChatGPT or Claude
 
-Copy the link to this public GitHub repository. Paste the following instruction into your chat, replacing the placeholder with the link:
+Copy the link to this public GitHub repository. Paste the following instruction into your chat:
 
 ```
 Use INTOS Director from this GitHub repository:
-[PASTE THE REPOSITORY LINK HERE]
+https://github.com/manolovni/Intos-Director
 Open and read the full SKILL.md file, then follow its
 methodology to help me create video prompts.
 ```
@@ -43,13 +45,34 @@ The directing instructions are in English by default. Spoken dialogue and visibl
 
 ### 4. Generate your video
 
-Copy the prompt into your preferred AI video generator, for example a suitable model on Higgsfield, or a compatible Kling, Seedance, or Veo workflow.
+Copy the prompt into your preferred AI video generator, for example a suitable model on [Higgsfield](https://higgsfield.ai?fpr=nikolay-067261), or a compatible Kling, Seedance, or Veo workflow.
+
+**Try Higgsfield:** [Get started with Higgsfield](https://higgsfield.ai?fpr=nikolay-067261). This is a referral link; INTOS Academy’s founder may receive a commission or referral benefit.
 
 Upload the referenced images, videos, or audio files to the video generator separately if it supports them. Set the duration and aspect ratio in its interface when available.
 
 Video models differ in supported durations, inputs, and audio or multi-shot capabilities. Tell the assistant which model you plan to use so it can adapt the prompt. Some productions may require multiple clips or editing.
 
-INTOS Director creates the prompt; it does not generate the video itself. Your video generation platform may have its own costs.
+INTOS Director prepares the prompts. Generating images or videos requires a compatible generator, available tools, or a separate platform. Your generation platform may have its own costs.
+
+## Build a Campaign
+
+When you want more than one video, ask INTOS Director to build a full campaign for your product or service.
+
+For example:
+
+> Analyze my product and propose five buyer audiences. Use my existing buyer profiles if I provide them. Research relevant current trends, develop one AI character for each audience, and write image prompts to generate the characters. Then help me create one advertising video for each character.
+
+The process is:
+
+1. **Audiences.** Use existing customer insights or develop clearly labeled buyer hypotheses.
+2. **Trends.** Research relevant current content formats and hooks using accessible, cited sources.
+3. **Characters.** Create one original character per selected audience and provide image generation prompts.
+4. **Character images.** Generate the images with your preferred image generator (for example, a suitable Seedream workflow), choose the reference images you like, and return them to the conversation.
+5. **Video concepts.** Connect each audience, character, product benefit, and creative hook.
+6. **Video prompts.** Generate production-ready prompts for the selected concepts, using the approved reference images.
+
+You can stop at any stage or request only audience analysis, trend research, character design, or video direction. If the AI cannot access live trends, provide relevant links or screenshots. Audience hypotheses are ideas to test, not verified customer data.
 
 ## What Can You Create?
 
@@ -63,7 +86,7 @@ INTOS Director creates the prompt; it does not generate the video itself. Your v
 
 ## What Makes INTOS Director Different?
 
-INTOS Director applies a structured professional production methodology with 14 prompt sections, covering everything from the creative concept to final quality control. It uses the sections relevant to your project.
+INTOS Director connects buyer audiences, evidence-based trend research, original character design, creative strategy, and a professional video production methodology with 14 prompt sections. It uses only the modules and sections relevant to your project.
 
 It standardizes the production process without limiting your creativity.
 
